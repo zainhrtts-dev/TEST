@@ -1,0 +1,6 @@
+{
+  "name": "HRMS Staff Database",
+  "description": "A professional Human Resource Management System for storing staff profile records, CNIC data, academic qualifications, and police verification files with a high-performance local database.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
